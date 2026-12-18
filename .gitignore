@@ -1,0 +1,23 @@
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Next.js Build Output
+.next/
+out/
+
+# Secrets & Environment Variables (keeps .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# OS Metadata & Archives
+.DS_Store
+._*
+*.tar.gz
+
+# User Uploads
+uploads/
